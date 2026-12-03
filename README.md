@@ -6,8 +6,6 @@ A Machine Learning project that predicts possible genetic disorder categories ba
 
 ## 🚀 Live Demo
 
-Try the application here:
-
 [Genetic Disorder Prediction – Streamlit App](https://genetic-disorder-project-fvttwlqycbsnz9q3qovcng.streamlit.app/)
 
 ## Technologies Used
@@ -32,9 +30,13 @@ Try the application here:
 - Genetic disorder prediction
 - Prediction confidence
 
+## Disclaimer
+
+For educational purposes only. This application does not provide medical diagnoses or replace professional medical advice.
+
 ## How to Run
 
-### 1. Clone the Repository
+Install the required dependencies:
 
 ```bash
-git clone https://github.com/thenmozhiravi1730-dot/Genetic-Disorder-Project.git
+pip install -r backend/requirements.txt
